@@ -103,7 +103,7 @@ export const ItinerarySection: React.FC = () => {
         </div>
 
         {/* Day Selector Buttons */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
           {FAMILY_ITINERARY.map((day, idx) => {
             const isSelected = selectedDayIndex === idx && viewMode === 'day';
             const isJeju = day.region === 'Jeju Island';
@@ -115,9 +115,9 @@ export const ItinerarySection: React.FC = () => {
                   setSelectedDayIndex(idx);
                   setViewMode('day');
                 }}
-                className={`shrink-0 px-3.5 py-2.5 rounded-2xl border text-left transition-all cursor-pointer ${
+                className={`w-full px-3.5 py-2.5 rounded-2xl border text-left transition-all cursor-pointer ${
                   isSelected
-                    ? 'bg-stone-900 text-white border-stone-900 shadow-md scale-102 font-bold'
+                    ? 'bg-stone-900 text-white border-stone-900 shadow-md ring-1 ring-stone-900/10 font-bold'
                     : 'bg-white text-stone-700 border-stone-200 hover:border-stone-400'
                 }`}
               >
@@ -125,11 +125,11 @@ export const ItinerarySection: React.FC = () => {
                   <span className={`text-[10px] font-bold uppercase tracking-wider ${isSelected ? 'text-amber-300' : 'text-stone-400'}`}>
                     Day {day.dayNumber} ({day.dayOfWeek})
                   </span>
-                  <span className="text-[10px]">
+                  <span className="text-[10px] shrink-0">
                     {isJeju ? '🍊' : day.region === 'Incheon' || day.region === 'Transit' ? '✈️' : '🏙️'}
                   </span>
                 </div>
-                <div className={`text-xs font-serif font-bold truncate max-w-[130px] ${isSelected ? 'text-white' : 'text-stone-900'}`}>
+                <div className={`text-xs font-serif font-bold truncate mt-0.5 ${isSelected ? 'text-white' : 'text-stone-900'}`}>
                   {day.date} · {day.region}
                 </div>
               </button>

@@ -539,9 +539,9 @@ export const FAMILY_ITINERARY: DayItinerary[] = [
       },
       {
         time: 'Afternoon',
-        activity: 'Airport Transfer to Incheon International Airport (ICN)',
+        activity: 'Booked Taxi Transfer to Incheon International Airport (ICN)',
         koreanName: '인천국제공항',
-        notes: 'Take the AREX Express train from Seoul Station or the Airport Limousine Bus directly to Incheon Airport. Scan passport & receipts at automated tax-refund kiosks before security.',
+        notes: 'Take a pre-booked taxi directly from Stanford Hotel Myeongdong to Incheon Airport for comfortable door-to-door luggage transport (approx. 60–75 mins depending on traffic). Scan passport & receipts at automated tax-refund kiosks before security.',
         category: 'transport',
         mapQuery: 'Incheon International Airport',
       },
