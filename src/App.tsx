@@ -112,7 +112,7 @@ export default function App() {
                       <span>Family Vacation Itinerary</span>
                     </div>
                     <h2 className="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
-                      Our 9-Day Winter Trip (8–16 Dec)
+                      Our 10-Day Winter Trip (8–17 Dec)
                     </h2>
                   </div>
                   <button
@@ -221,7 +221,7 @@ export default function App() {
                         <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-black/20" />
                         <div className="absolute top-2.5 left-2.5">
                           <span className="bg-rose-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">
-                            Days 4–8 · 12–16 Dec
+                            Days 4–9 · 12–17 Dec
                           </span>
                         </div>
                         <div className="absolute bottom-2.5 left-2.5 text-white text-xs font-bold">
@@ -233,10 +233,10 @@ export default function App() {
                           Myeongdong, Seongsu & Palaces
                         </h3>
                         <p className="text-xs text-stone-600 line-clamp-2 leading-relaxed">
-                          Flight KE1180 to Gimpo, Dongdaemun shopping, Seongsu salt bread & NYU NYU, Tosokchon samgyetang, and Gyeongbokgung!
+                          Flight KE1180 to Gimpo, Dongdaemun DIY keycaps, Seongsu salt bread & NYU NYU, Gyeongbokgung, Mangwon Market, and Yoonseul BBQ!
                         </p>
                         <div className="text-[11px] text-stone-500 bg-stone-50 p-2 rounded-lg border border-stone-100">
-                          🏨 Stanford Hotel Myeongdong (4 Nights)
+                          🏨 Stanford Hotel Myeongdong (5 Nights)
                         </div>
                       </div>
                     </div>

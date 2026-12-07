@@ -50,7 +50,7 @@ export const ItinerarySection: React.FC = () => {
           <div className="relative z-10 space-y-2.5 max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-semibold">
               <Heart className="w-3.5 h-3.5 text-rose-200 fill-rose-200" />
-              <span>Our Family Holiday · 8 Dec – 16 Dec</span>
+              <span>Our Family Holiday · 8 Dec – 17 Dec</span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-serif font-bold tracking-tight">
@@ -58,7 +58,7 @@ export const ItinerarySection: React.FC = () => {
             </h1>
 
             <p className="text-xs sm:text-sm text-stone-100 font-normal leading-relaxed">
-              Complete 9-day family holiday schedule: Singapore ✈️ Incheon Airport ➔ 3 Nights in Scenic Jeju Island ➔ 4 Nights in Downtown Seoul Myeongdong.
+              Complete 10-day family holiday schedule: Singapore ✈️ Incheon Airport ➔ 3 Nights in Scenic Jeju Island ➔ 5 Nights in Downtown Seoul Myeongdong.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-2 text-xs">
@@ -66,7 +66,7 @@ export const ItinerarySection: React.FC = () => {
                 🍊 3 Days in Jeju (Black Pork, Mandarins & Cliffs)
               </span>
               <span className="bg-black/30 backdrop-blur-xs px-3 py-1 rounded-full border border-white/20">
-                🏙️ 5 Days in Seoul (Myeongdong, Seongsu & Palaces)
+                🏙️ 6 Days in Seoul (Myeongdong, Seongsu & Palaces)
               </span>
               <span className="bg-black/30 backdrop-blur-xs px-3 py-1 rounded-full border border-white/20">
                 🏨 3 Confirmed Hotels
@@ -79,7 +79,7 @@ export const ItinerarySection: React.FC = () => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="text-xs font-bold uppercase tracking-wider text-stone-700 flex items-center gap-2">
             <Calendar className="w-4 h-4 text-rose-600" />
-            <span>Select Day (8 Dec - 16 Dec)</span>
+            <span>Select Day (8 Dec - 17 Dec)</span>
           </div>
 
           <div className="flex items-center gap-1 bg-stone-200/80 p-1 rounded-xl text-xs font-bold self-start sm:self-auto">
@@ -97,7 +97,7 @@ export const ItinerarySection: React.FC = () => {
                 viewMode === 'full' ? 'bg-white text-stone-900 shadow-xs' : 'text-stone-600 hover:text-stone-900'
               }`}
             >
-              Full 9-Day Overview
+              Full 10-Day Overview
             </button>
           </div>
         </div>
@@ -126,7 +126,7 @@ export const ItinerarySection: React.FC = () => {
                     Day {day.dayNumber} ({day.dayOfWeek})
                   </span>
                   <span className="text-[10px]">
-                    {isJeju ? '🍊' : day.region === 'Incheon' ? '✈️' : '🏙️'}
+                    {isJeju ? '🍊' : day.region === 'Incheon' || day.region === 'Transit' ? '✈️' : '🏙️'}
                   </span>
                 </div>
                 <div className={`text-xs font-serif font-bold truncate max-w-[130px] ${isSelected ? 'text-white' : 'text-stone-900'}`}>
@@ -295,7 +295,7 @@ export const ItinerarySection: React.FC = () => {
                         </div>
                         <div className="absolute bottom-2.5 left-2.5">
                           <span className="text-xs font-bold text-amber-300">
-                            {isJeju ? '🍊 Jeju Island' : day.region === 'Incheon' ? '✈️ Incheon' : '🏙️ Seoul'}
+                            {isJeju ? '🍊 Jeju Island' : day.region === 'Incheon' ? '✈️ Incheon' : day.region === 'Transit' ? '✈️ Departure' : '🏙️ Seoul'}
                           </span>
                         </div>
                       </div>
@@ -363,7 +363,7 @@ export const ItinerarySection: React.FC = () => {
             </div>
 
             <div className="bg-stone-50 p-4 rounded-2xl border border-stone-100 space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-stone-400">Nights 4–7 (12–16 Dec)</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-stone-400">Nights 4–8 (12–17 Dec)</span>
               <div className="font-bold text-sm text-stone-900">Stanford Hotel Myeongdong</div>
               <div className="text-stone-500">Downtown Seoul (steps from Line 2 & Lotte Dept Store)</div>
               <div className="text-[11px] text-emerald-700 font-semibold pt-1">✓ Flight: KE1180 (12:00 PM - 1:15 PM)</div>
@@ -389,7 +389,7 @@ export const ItinerarySection: React.FC = () => {
             </div>
 
             <div className="space-y-1.5">
-              <div className="font-bold text-sky-900">Seoul (12–16 Dec): ~-4°C to 4°C</div>
+              <div className="font-bold text-sky-900">Seoul (12–17 Dec): ~-4°C to 4°C</div>
               <p className="leading-relaxed text-sky-900/80">
                 Freezing continental winter weather. Wear thermal innerwear (Heattech), fleece-lined gloves, and scarves for walking in Myeongdong, Seongsu, and palace courtyards. Buy disposable heat packs ("hot-paek") at CU or GS25 for coat pockets!
               </p>

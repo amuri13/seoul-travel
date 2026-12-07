@@ -17,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               Seoul & Jeju Family Guide
             </span>
             <p className="text-stone-400 leading-relaxed text-xs">
-              Our curated family vacation handbook for December 8–16. Covering Singapore flight transfers,
+              Our curated family vacation handbook for December 8–17. Covering Singapore flight transfers,
               Jeju Island coastal road & black pork, Myeongdong shopping, Seongsu bakeries, and Joseon palaces.
             </p>
           </div>
@@ -30,7 +30,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <ul className="space-y-1.5 text-stone-400">
               <li>
                 <button onClick={() => onNavigate('itinerary')} className="text-rose-400 hover:text-rose-300 font-semibold transition-colors cursor-pointer">
-                  🗓️ 9-Day Family Itinerary (8–16 Dec)
+                  🗓️ 10-Day Family Itinerary (8–17 Dec)
                 </button>
               </li>
               <li>

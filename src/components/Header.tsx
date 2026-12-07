@@ -39,7 +39,7 @@ export const Header: React.FC<HeaderProps> = ({
               <div className="text-base sm:text-lg font-bold tracking-tight text-stone-900 group-hover:text-rose-600 transition-colors font-serif leading-tight flex items-center gap-1.5">
                 <span>Seoul & Jeju Holiday</span>
                 <span className="hidden sm:inline-block text-[10px] bg-rose-100 text-rose-800 font-sans font-bold px-2 py-0.2 rounded-full">
-                  Dec 8–16
+                  Dec 8–17
                 </span>
               </div>
               <div className="text-[10px] font-sans font-medium text-stone-400 tracking-wider uppercase -mt-0.5">

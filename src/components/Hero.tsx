@@ -11,7 +11,7 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
   const quickCategories = [
-    { id: 'itinerary', label: 'Itinerary', icon: '🗓️', desc: '8–16 Dec (9 Days)', highlight: true },
+    { id: 'itinerary', label: 'Itinerary', icon: '🗓️', desc: '8–17 Dec (10 Days)', highlight: true },
     { id: 'eat', label: 'Eat', icon: '🍜', desc: 'Black pork & BBQ' },
     { id: 'shop', label: 'Shop', icon: '🛍️', desc: 'Olive Young & Lotte' },
     { id: 'neighbourhoods', label: 'Districts', icon: '🏙️', desc: 'Myeongdong & Seongsu' },
@@ -36,17 +36,17 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
     },
     {
       title: 'Seongsu Bakeries & NYU NYU',
-      tag: 'Day 6 Highlights ☕',
+      tag: 'Day 5 Highlights ☕',
       image: SEOUL_IMAGES.seongsuStreet,
       target: 'itinerary',
       desc: 'Salt bread, fruit daifuku mochi & Musinsa gifts'
     },
     {
-      title: 'Palaces & Tosokchon Samgyetang',
+      title: 'Palaces, Bukchon & Yoonseul BBQ',
       tag: 'Day 7 Tradition 🎎',
       image: SEOUL_IMAGES.bukchonHanok,
       target: 'itinerary',
-      desc: 'Gyeongbokgung, Bukchon Hanok & ginseng chicken soup'
+      desc: 'Gyeongbokgung, Bukchon Hanok, ACG & Yoonseul Charcoal Grill'
     },
   ];
 
@@ -68,7 +68,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
           <div className="relative z-10 max-w-3xl space-y-3 sm:space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/80 backdrop-blur-md border border-rose-300/30 text-white text-xs font-bold">
               <Heart className="w-3.5 h-3.5 fill-white" />
-              <span>Our Family Vacation · Seoul & Jeju in December (8–16 Dec)</span>
+              <span>Our Family Vacation · Seoul & Jeju in December (8–17 Dec)</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-serif font-bold tracking-tight text-white leading-tight">
@@ -87,7 +87,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
                 className="bg-rose-600 hover:bg-rose-700 text-white px-6 py-3 rounded-2xl text-xs sm:text-sm font-bold shadow-md flex items-center justify-center gap-2 cursor-pointer transition-all hover:scale-102"
               >
                 <Calendar className="w-4 h-4" />
-                <span>Open 9-Day Family Itinerary (8–16 Dec) 🗓️</span>
+                <span>Open 10-Day Family Itinerary (8–17 Dec) 🗓️</span>
               </button>
             </div>
           </div>
